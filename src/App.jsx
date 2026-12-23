@@ -4,7 +4,7 @@ const App = () => {
   return (
     <>
       <div className="container">
-        <h1>YYYY - Heading</h1>
+        <h1>Welcome to My React Project</h1>
         <button>Click Me</button>
       </div>
 
